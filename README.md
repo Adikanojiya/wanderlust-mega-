@@ -1,5 +1,7 @@
 # Wanderlust - Your Ultimate Travel Blog 🌍✈️
 
+
+
 WanderLust is a simple MERN travel blog website ✈ This project is aimed to help people to contribute in open source, upskill in react and also master git.
 
 ![Preview Image](https://github.com/krishnaacharyaa/wanderlust/assets/116620586/17ba9da6-225f-481d-87c0-5d5a010a9538)
@@ -13,6 +15,23 @@ WanderLust is a simple MERN travel blog website ✈ This project is aimed to hel
 <img src="https://github.com/DevMadhup/Wanderlust-Mega-Project/blob/main/Assets/DevSecOps%2BGitOps.gif" />
 
 #
+## 🚀 My Contribution & Understanding
+
+As part of my DevOps learning journey, I have deeply studied, understood, and documented the complete end-to-end CI/CD and DevSecOps pipeline implemented in this project.
+
+I explored how multiple tools and technologies are integrated together in a real-world production-like environment, including Jenkins pipelines, Docker containerization, Kubernetes (EKS) orchestration, and GitOps deployment using ArgoCD.
+
+I have gone through each stage of the pipeline such as:
+- Parameter validation and pipeline structuring
+- CI workflow (build, test, and Docker image creation)
+- Security scanning using OWASP Dependency Check and Trivy
+- Code quality analysis using SonarQube
+- Continuous Deployment using ArgoCD
+- Monitoring setup using Prometheus and Grafana
+- Email notifications and alerting mechanisms
+
+Additionally, I analyzed how Jenkins Shared Libraries are used to modularize and reuse pipeline logic, and how different services are securely integrated using credentials and environment configurations.
+This project reflects my hands-on learning approach towards mastering CI/CD, Kubernetes, and DevSecOps practices.
 
 ## Tech stack used in this project:
 - GitHub (Code)
