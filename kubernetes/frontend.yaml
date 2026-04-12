@@ -30,7 +30,7 @@ metadata:
 spec:
   type: NodePort
   selector:
-    app: frontend
+    app: frontend                                                                  
   ports:
     - port: 5173
       targetPort: 5173
